@@ -1,0 +1,9 @@
+project: savantenvs/Sunshine
+target: control-packet
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/control-packet/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_control_packet
+    libfuzzer: true
+    timeout: 10

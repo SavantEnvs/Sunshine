@@ -1,0 +1,9 @@
+project: savantenvs/Sunshine
+target: crypto-pairing
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/crypto-pairing/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_crypto_pairing
+    libfuzzer: true
+    timeout: 10

@@ -1,0 +1,9 @@
+project: savantenvs/Sunshine
+target: utility-from-hex
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/utility-from-hex/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_utility_from_hex
+    libfuzzer: true
+    timeout: 10

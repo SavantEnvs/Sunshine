@@ -1,0 +1,6 @@
+DESCRIBE rtsp://10.0.0.1:48010 RTSP/1.0
+CSeq: 2
+X-GS-ClientVersion: 14
+Host: 10.0.0.1
+Accept: application/sdp
+
